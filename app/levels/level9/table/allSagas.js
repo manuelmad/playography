@@ -2183,7 +2183,7 @@ const sonic = {
             "GAME": "Sonic Rush",
             "SYSTEM": "NINTENDO DS",
             "YEAR": 2005,
-            "PLAYED": "false"
+            "PLAYED": "true"
         },
         {
             "GAME": "Sonic the Hedgehog",

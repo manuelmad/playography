@@ -56,10 +56,10 @@ tr td, tr th {
 #ghost-n-goblins table tbody tr:nth-child(10),
 #mega-man table tbody tr:nth-child(27),
 #mega-man table tbody tr:nth-child(40),
-#mega-man table tbody tr:nth-child(43),
-#mega-man table tbody tr:nth-child(45),
-#mega-man table tbody tr:nth-child(48),
-#mega-man table tbody tr:nth-child(60),
+#mega-man table tbody tr:nth-child(44),
+#mega-man table tbody tr:nth-child(46),
+#mega-man table tbody tr:nth-child(49),
+#mega-man table tbody tr:nth-child(61),
 #pokemon table tbody tr:nth-child(30) {
 	border-bottom: 0.3rem solid var(--black);
 }
