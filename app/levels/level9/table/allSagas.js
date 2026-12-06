@@ -2973,7 +2973,7 @@ const superMario = {
             "GAME": "Mario + Rabbids Kingdom Battle: Donkey Kong Adventure",
             "SYSTEM": "NINTENDO SWITCH",
             "YEAR": 2018,
-            "PLAYED": "false"
+            "PLAYED": "true"
         },
         {
             "GAME": "Super Mario Party",
