@@ -793,7 +793,7 @@ const megaMan = {
             "GAME": "Mega Man 11",
             "SYSTEM": "NINTENDO SWITCH",
             "YEAR": 2018,
-            "PLAYED": "false"
+            "PLAYED": "true"
         },
         {
             "GAME": "Mega Man X",
